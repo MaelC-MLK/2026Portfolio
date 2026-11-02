@@ -1,0 +1,22 @@
+[
+  {
+    "titre": "Refonte ERP PHP 8",
+    "annee": "2025",
+    "role": "Alternant technicien informatique et développeur web, FLEXOCOLOR",
+    "stack": ["PHP", "SQL", "JavaScript", "HTML", "CSS"],
+    "resume": "Bascule de l'entièreté l'ERP interne de PHP 5 vers PHP 8 et refactoring complet de l'application.",
+    "lien": "",
+    "github": "",
+    "image": ""
+  },
+  {
+    "titre": "Application web interne",
+    "annee": "2024",
+    "role": "Stagiaire développeur web, CYL&COM",
+    "stack": ["React", "TypeScript", "Figma"],
+    "resume": "Application web interne développée pendant mon stage, intégrée à partir de maquettes Figma.",
+    "lien": "",
+    "github": "",
+    "image": ""
+  }
+]
