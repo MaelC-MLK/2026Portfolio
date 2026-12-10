@@ -212,7 +212,59 @@
 }
 .passer:hover { color: var(--second-color); }
 
+.ouvertureActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 2.25rem 0 0;
+  animation: apparition 0.8s 1.35s ease both;
+}
+
 /* ===== Synopsis ===== */
+.citation {
+  margin: 0.5rem 0 2rem;
+  padding-left: 1.25rem;
+  border-left: 3px solid var(--second-color);
+  font-family: var(--font-titre), Impact, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+/* Box office : chiffres clés sous le synopsis */
+.boxOffice {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  margin: 3rem 0 0;
+  background: var(--ligne);
+  border: 1px solid var(--ligne);
+}
+@media (min-width: 768px) { .boxOffice { grid-template-columns: repeat(4, 1fr); } }
+.boxOffice div {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 1.25rem;
+  background: var(--bg);
+}
+.boxOffice dd {
+  margin: 0;
+  font-family: var(--font-titre), Impact, sans-serif;
+  font-weight: 900;
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  line-height: 1;
+  color: var(--second-color);
+}
+.boxOffice dt {
+  margin-top: 0.4rem;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+:global(.reveal--vu) .boxOffice div { animation: apparition 0.6s calc(0.3s + var(--i) * 0.1s) ease both; }
 .synopsis {
   max-width: 44rem;
   font-size: 1.125rem;
@@ -502,8 +554,21 @@
 .formulaire button { margin-top: 1rem; }
 .formulaireEtat { min-height: 1.5rem; margin: 0.5rem 0 0; }
 
+/* Carton FIN façon fin de film */
+.carteFin {
+  margin: 6rem 0 0;
+  text-align: center;
+  font-family: var(--font-titre), Impact, sans-serif;
+  font-weight: 900;
+  font-size: clamp(5rem, 18vw, 11rem);
+  line-height: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--text);
+}
 .fin {
-  margin: 5rem 0 0;
+  margin: 1.5rem 0 0;
   text-align: center;
   font-size: 0.75rem;
   letter-spacing: 0.2em;

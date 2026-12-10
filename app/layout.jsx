@@ -23,7 +23,7 @@ const mono = localFont({
   display: "swap",
 });
 
-const titreSite = "Maël Cheron, technicien informatique et développeur web";
+const titreSite = "Maël Cheron, développeur web junior et technicien informatique";
 const description =
   "Portfolio de Maël Cheron, Développeur web junior & technicien informatique en Dordogne. Support, parc informatique, Dev Web, VibeCode.";
 
