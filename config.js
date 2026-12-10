@@ -1,6 +1,6 @@
 // Seul endroit à modifier pour le domaine, les réseaux, le contact et la disponibilité.
 const config = {
-  domaine: "https://maelcheron.example", // A REMPLACER : nom de domaine final, sans slash final
+  domaine: "https://maelcheron.vercel.app", // nom de domaine final, sans slash final
   nom: "Maël Cheron",
   email: "maelcheron@gmail.com",
   localisation: "Périgueux / Limoges, France",
