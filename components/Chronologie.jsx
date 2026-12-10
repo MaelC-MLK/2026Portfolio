@@ -40,7 +40,7 @@ export default function Chronologie() {
         <h2 id="titre-chronologie">Chronologie</h2>
         <ol className={s.frise}>
           {etapes.map((e, i) => (
-            <li key={e.titre} className={s.etape}>
+            <li key={e.titre} className={s.etape} style={{ "--i": i }}>
               <p className={`mono ${s.etapeDate}`}>{e.date}</p>
               <p className="scene">Archive {String(i + 1).padStart(2, "0")} · {e.type}</p>
               <h3>{e.titre}</h3>

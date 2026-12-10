@@ -45,6 +45,26 @@ h1, h2, h3 {
 h2 { font-size: clamp(2.5rem, 8vw, 4.5rem); margin-bottom: 2rem; }
 h3 { font-size: 1.6rem; font-weight: 700; }
 
+/* Grand numéro de scène en contour derrière chaque titre de section (02, 03, ...) */
+#contenu { counter-reset: scene 1; }
+section[id] h2 { position: relative; counter-increment: scene; }
+section[id] h2::before {
+  content: counter(scene, decimal-leading-zero);
+  content: counter(scene, decimal-leading-zero) / "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  z-index: -1;
+  transform: translateY(-50%);
+  font-size: clamp(6rem, 22vw, 14rem);
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(237, 234, 224, 0.09);
+  pointer-events: none;
+}
+
+::selection { background: var(--second-color); color: var(--bg); }
+
 p { margin: 0 0 1rem; }
 
 a {
