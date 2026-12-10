@@ -20,7 +20,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
   <text x="600" y="210" text-anchor="middle" font-family="Consolas, monospace" font-size="22" letter-spacing="5" fill="#8A8FA8">SC. 01 / PRISE 1</text>
   <text x="600" y="350" text-anchor="middle" font-family="Impact, 'Arial Narrow', sans-serif" font-size="150" fill="#EDEAE0">MAËL CHERON</text>
   <rect x="560" y="390" width="80" height="4" fill="#F9EB0C"/>
-  <text x="600" y="460" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="34" fill="#EDEAE0">Technicien informatique &amp; développeur web</text>
+  <text x="600" y="460" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="34" fill="#EDEAE0">Développeur web junior &amp; technicien informatique</text>
 </svg>`;
 
 await sharp(Buffer.from(svg)).png().toFile("public/og.png");

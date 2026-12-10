@@ -1,10 +1,31 @@
 [
   {
+    "titre": "Hooklip",
+    "annee": "2026",
+    "statut": "En développement",
+    "role": "Projet personnel, conception et développement",
+    "stack": ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Python", "FFmpeg", "Docker"],
+    "resume": "Studio de clipping : importer une VOD, repérer les meilleurs moments, monter des clips verticaux sous titrés puis les publier sur YouTube, TikTok et Instagram.",
+    "lien": "https://hooklip.io/",
+    "github": "https://github.com/MaelC-MLK/clipforge",
+    "image": ""
+  },
+  {
+    "titre": "Lucarne TCG",
+    "annee": "2026",
+    "role": "Projet personnel, conception et développement",
+    "stack": ["Next.js", "TypeScript", "Drizzle", "PostgreSQL", "Redis", "Better Auth", "Playwright", "Docker"],
+    "resume": "Jeu web gratuit de collection de cartes de footballeurs et footballeuses : ouverture de packs, marché entre joueurs, cartes générées à partir des données de Wikidata et Wikipédia.",
+    "lien": "https://lucarnetcg.com",
+    "github": "",
+    "image": ""
+  },
+  {
     "titre": "Refonte ERP PHP 8",
     "annee": "2025",
     "role": "Alternant technicien informatique et développeur web, FLEXOCOLOR",
     "stack": ["PHP", "SQL", "JavaScript", "HTML", "CSS"],
-    "resume": "Bascule de l'entièreté l'ERP interne de PHP 5 vers PHP 8 et refactoring complet de l'application.",
+    "resume": "Bascule de l'ERP interne de PHP 5 vers PHP 8 et refactoring complet de l'application.",
     "lien": "",
     "github": "",
     "image": ""

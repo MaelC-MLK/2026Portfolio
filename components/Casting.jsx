@@ -12,9 +12,9 @@ const roles = [
   {
     nom: "Développement web",
     Icone: Code,
-    outils: ["HTML", "CSS", "Tailwind", "WordPress", "JavaScript", "React", "Next.js", "PHP", "Symfony", "API REST", "Docker"],
+    outils: ["HTML", "CSS", "Tailwind", "WordPress", "JavaScript", "TypeScript", "React", "Next.js", "PHP", "Symfony", "Python", "API REST", "Docker"],
   },
-  { nom: "Bases de données", Icone: Database, outils: ["MySQL", "MongoDB"] },
+  { nom: "Bases de données", Icone: Database, outils: ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Prisma", "Drizzle"] },
   { nom: "Organisation", Icone: ClipboardList, outils: ["Méthode agile", "Rétroplanning", "Trello", "GitHub", "Discord"] },
 ];
 
