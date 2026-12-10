@@ -1,4 +1,4 @@
-import { Monitor, Code, Database, ClipboardList } from "lucide-react";
+import { Monitor, Code, Database, ClipboardList, Bot } from "lucide-react";
 import Reveal from "./Reveal";
 import s from "./film.module.css";
 
@@ -16,6 +16,12 @@ const roles = [
   },
   { nom: "Bases de données", Icone: Database, outils: ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Prisma", "Drizzle"] },
   { nom: "Organisation", Icone: ClipboardList, outils: ["Méthode agile", "Rétroplanning", "Trello", "GitHub", "Discord"] },
+  {
+    nom: "IA & automatisation",
+    Icone: Bot,
+    outils: ["Agents IA", "Automatisations", "Intégration d'API IA", "Claude", "ChatGPT", "Copilot"],
+    notions: "Des outils au service du code : je garde la main sur l'architecture et la relecture.",
+  },
 ];
 
 export default function Casting() {
@@ -25,8 +31,8 @@ export default function Casting() {
         <p className="scene">SC. 03 / PRISE 2</p>
         <h2 id="titre-casting">Casting</h2>
         <ul className={s.casting}>
-          {roles.map(({ nom, Icone, outils, notions }) => (
-            <li key={nom} className={s.role}>
+          {roles.map(({ nom, Icone, outils, notions }, i) => (
+            <li key={nom} className={s.role} style={{ "--i": i }}>
               <Icone size={22} strokeWidth={1.5} aria-hidden="true" className={s.roleIcone} />
               <p className="scene">Dans le rôle de</p>
               <h3>{nom}</h3>
@@ -38,8 +44,6 @@ export default function Casting() {
           ))}
         </ul>
         <p className={s.secondsRoles}>
-          <span className="mono">Outils IA</span> Copilot, Claude, ChatGPT, agents IA.
-          <br />
           <span className="mono">Langues</span> Français natif, anglais B2, espagnol A2.
         </p>
       </Reveal>
