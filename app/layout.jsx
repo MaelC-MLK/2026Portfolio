@@ -1,12 +1,27 @@
-import { Big_Shoulders, IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import Nav from "@/components/Nav";
 import config from "@/config";
 import "./globals.css";
 
+// Polices Google (sous-ensemble latin) copiées dans app/fonts : next/font/google échouait au build sur Vercel.
 // Big Shoulders Display a été fusionnée dans Big Shoulders : l'axe opsz donne la coupe Display aux grandes tailles.
-const titre = Big_Shoulders({ subsets: ["latin"], axes: ["opsz"], variable: "--font-titre", display: "swap", adjustFontFallback: false });
-const texte = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-texte", display: "swap" });
-const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono", display: "swap" });
+const titre = localFont({ src: "./fonts/big-shoulders.woff2", weight: "100 900", variable: "--font-titre", display: "swap" });
+const texte = localFont({
+  src: [
+    { path: "./fonts/plex-sans-400.woff2", weight: "400" },
+    { path: "./fonts/plex-sans-600.woff2", weight: "600" },
+  ],
+  variable: "--font-texte",
+  display: "swap",
+});
+const mono = localFont({
+  src: [
+    { path: "./fonts/plex-mono-400.woff2", weight: "400" },
+    { path: "./fonts/plex-mono-500.woff2", weight: "500" },
+  ],
+  variable: "--font-mono",
+  display: "swap",
+});
 
 const titreSite = "Maël Cheron, technicien informatique et développeur web";
 const description =
