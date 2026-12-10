@@ -2,6 +2,8 @@
 
 Portfolio personnel de Maël Cheron, développeur web junior et technicien informatique.
 
+Site en ligne : https://maelcheron.vercel.app
+
 Le site est construit comme un film : chaque section est une séquence, avec son code de plan façon claquette (« SC. 01 / PRISE 1 »).
 
 1. **Ouverture** : carton titre sur un champ d'étoiles en CSS
