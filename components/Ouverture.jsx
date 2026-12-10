@@ -1,3 +1,4 @@
+import Link from "next/link";
 import s from "./film.module.css";
 
 export default function Ouverture() {
@@ -10,6 +11,10 @@ export default function Ouverture() {
         <h1 id="titre-ouverture" className={s.ouvertureTitre}>Maël Cheron</h1>
         <span className={s.ouvertureTrait} aria-hidden="true" />
         <p className={s.ouvertureSousTitre}>Développeur web JR &amp; Technicien informatique </p>
+        <p className={s.ouvertureActions}>
+          <Link href="/projets" className="bouton">Voir la filmographie</Link>
+          <a href="#contact" className="bouton bouton--ligne">Me contacter</a>
+        </p>
       </div>
       <a href="#contact" className={s.passer}>Passer le générique</a>
     </section>

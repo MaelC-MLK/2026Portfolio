@@ -47,7 +47,8 @@ export default function Generique() {
           </div>
           <FormulaireContact endpoint={config.formspree} email={config.email} />
         </div>
-        <p className={`mono ${s.fin}`}>© {new Date().getFullYear()} {config.nom} · Fin</p>
+        <p className={s.carteFin} aria-hidden="true">Fin</p>
+        <p className={`mono ${s.fin}`}>© {new Date().getFullYear()} {config.nom}</p>
       </Reveal>
     </section>
   );
