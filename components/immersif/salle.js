@@ -280,6 +280,7 @@ export async function creerSalle(canvas, { bobine, reduit, trouvees = [] }) {
   ciel.renderOrder = -1;
   scene.add(ciel);
 
+  const yMilieu = (yDe(aMin) + yDe(aMax)) / 2;
   const yHaut = yDe(aMin) + 4;
   const yBas = yDe(aMax) - 4;
   const poussiere = nuage(
@@ -374,20 +375,22 @@ export async function creerSalle(canvas, { bobine, reduit, trouvees = [] }) {
     lisse.x += (souris.x - lisse.x) * 0.05;
     lisse.y += (souris.y - lisse.y) * 0.05;
 
-    const a = angleDe(Math.min(courant, dernier));
+    // Après le générique, la caméra parcourt les dernières images (0,8 chapitre), puis recule
+    const a = angleDe(Math.min(courant, dernier + 0.8));
     const y = yDe(a);
     const cx = Math.cos(a);
     const cz = Math.sin(a);
     // Plan final : au générique, la caméra recule sur le même axe et sort de la bobine
-    const fin = lisser(borne((courant - (dernier - 0.55)) / 0.55));
+    const fin = lisser(borne((courant - (dernier + 0.8)) / 0.4));
 
     dedans.set(-cx * 1.4 - cz * lisse.x * 0.3, y + 0.2 - lisse.y * 0.25, -cz * 1.4 + cx * lisse.x * 0.3);
-    dehors.set(-cx * (R + 8), y + 3.2, -cz * (R + 8));
+    const recul = R + (etroit ? 18 : 11);
+    dehors.set(-cx * recul, yMilieu + 2.5, -cz * recul);
     camera.position.lerpVectors(dedans, dehors, fin);
     visee.copy(point(a - (etroit ? 0 : 0.38) * (1 - fin) + lisse.x * 0.05));
     visee.y = y - (etroit ? 0.75 : 0) * (1 - fin) - fin * 1.2;
     const decale = etroit ? 0 : 3.2;
-    visee.lerp(new THREE.Vector3(cz * decale, y - 1.4, -cx * decale), fin);
+    visee.lerp(new THREE.Vector3(cz * decale, yMilieu - 0.5, -cx * decale), fin);
     camera.lookAt(visee);
     camera.rotateZ(borne(vitesse * 0.12, -0.06, 0.06));
     camera.fov = fovBase + Math.min(Math.abs(vitesse) * 10, 9) + fin * 6;
