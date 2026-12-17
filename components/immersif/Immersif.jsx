@@ -210,8 +210,11 @@ export default function Immersif({ projets }) {
           c = i + (ecart > 0 ? Math.min(1, (y - centres[i]) / ecart) : 1);
         }
       }
+      // Épilogue : au delà du générique, le défilement restant fait défiler les dernières images puis le plan final
+      const dernierCentre = centres[centres.length - 1];
+      if (y > dernierCentre && max > dernierCentre) c = centres.length - 1 + (1.2 * (y - dernierCentre)) / (max - dernierCentre);
       salle?.aller(c);
-      setActif(Math.round(c));
+      setActif(Math.min(Math.round(c), chapitres.length - 1));
       const p = max > 0 ? y / max : 0;
       const sec = p * DUREE;
       if (tc.current) tc.current.textContent = `00:${deux(sec / 60)}:${deux(sec % 60)}:${deux((sec * 24) % 24)}`;
@@ -477,6 +480,8 @@ export default function Immersif({ projets }) {
           <p className={s.fin} aria-hidden="true">Fin</p>
         </>,
       )}
+
+      <div className={s.epilogue} aria-hidden="true" />
 
       <nav className={s.rail} aria-label="Chapitres">
         {chapitres.map((c, i) => (
