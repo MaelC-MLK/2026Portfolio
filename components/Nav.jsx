@@ -1,4 +1,8 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Clapperboard } from "lucide-react";
 import s from "./film.module.css";
 
 const liens = [
@@ -11,6 +15,8 @@ const liens = [
 ];
 
 export default function Nav() {
+  // La version immersive a son propre HUD
+  if (usePathname() === "/immersif") return null;
   return (
     <header className={s.nav}>
       <Link href="/" className={s.navMarque} aria-label="Maël Cheron, accueil">MC</Link>
@@ -21,6 +27,10 @@ export default function Nav() {
           ))}
         </ul>
       </nav>
+      <Link href="/immersif" className={s.navImmersif}>
+        <Clapperboard size={16} strokeWidth={1.5} aria-hidden="true" />
+        Immersif
+      </Link>
     </header>
   );
 }

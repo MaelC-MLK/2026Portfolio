@@ -1,5 +1,6 @@
 import localFont from "next/font/local";
 import Nav from "@/components/Nav";
+import BoutonImmersif from "@/components/BoutonImmersif";
 import config from "@/config";
 import "./globals.css";
 
@@ -54,6 +55,7 @@ export default function RootLayout({ children }) {
         <a href="#contenu" className="evitement">Aller au contenu</a>
         <Nav />
         <main id="contenu">{children}</main>
+        <BoutonImmersif />
       </body>
     </html>
   );

@@ -1,7 +1,7 @@
 import Reveal from "./Reveal";
 import s from "./film.module.css";
 
-const etapes = [
+export const etapes = [
   {
     date: "2022",
     type: "Formation",
