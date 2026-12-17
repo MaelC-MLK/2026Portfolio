@@ -2,7 +2,7 @@ import { Monitor, Code, Database, ClipboardList, Bot } from "lucide-react";
 import Reveal from "./Reveal";
 import s from "./film.module.css";
 
-const roles = [
+export const roles = [
   {
     nom: "Support & parc",
     Icone: Monitor,
