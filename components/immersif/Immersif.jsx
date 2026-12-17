@@ -313,6 +313,9 @@ export default function Immersif({ projets }) {
             Six bobines dorées sont cachées dans la pellicule. Cliquez dessus pour débloquer le director's cut.
           </p>
           <button type="button" className="bouton" onClick={() => aller(1)}>Lancer la projection</button>
+          <p className={s.note}>
+            Si la projection saccade, activez l'accélération matérielle dans les paramètres de votre navigateur.
+          </p>
         </>,
       )}
 
