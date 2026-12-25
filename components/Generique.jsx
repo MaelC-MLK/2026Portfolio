@@ -1,14 +1,8 @@
-import { Mail, MapPin, Download, Github, Linkedin, Briefcase } from "lucide-react";
+import { Mail, MapPin, Download, Github } from "lucide-react";
 import config from "@/config";
 import FormulaireContact from "./FormulaireContact";
 import Reveal from "./Reveal";
 import s from "./film.module.css";
-
-const reseaux = [
-  ["GitHub", config.reseaux.github, Github],
-  ["LinkedIn", config.reseaux.linkedin, Linkedin],
-  ["Malt", config.reseaux.malt, Briefcase],
-];
 
 export default function Generique() {
   return (
@@ -32,15 +26,10 @@ export default function Generique() {
               <MapPin size={20} strokeWidth={1.5} aria-hidden="true" />
               {config.localisation}
             </p>
-            <ul className={s.reseaux}>
-              {reseaux.map(([nom, url, Icone]) => (
-                <li key={nom}>
-                  <a href={url} target="_blank" rel="noopener noreferrer" aria-label={nom} title={nom}>
-                    <Icone size={20} strokeWidth={1.5} aria-hidden="true" />
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <p className={s.ligneIcone}>
+              <Github size={20} strokeWidth={1.5} aria-hidden="true" />
+              <a href={config.reseaux.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
             <a href={config.cv} className="bouton" download>
               <Download size={16} strokeWidth={1.5} aria-hidden="true" /> Télécharger le CV
             </a>

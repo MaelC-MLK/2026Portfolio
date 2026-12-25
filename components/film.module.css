@@ -518,17 +518,6 @@
 }
 .dispoPoint { flex: none; width: 8px; height: 8px; margin-top: 0.3rem; background: var(--second-color); }
 .ligneIcone { display: flex; align-items: center; gap: 0.75rem; }
-.reseaux { display: flex; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
-.reseaux a {
-  display: grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  border: 1px solid var(--ligne);
-  transition: border-color 0.2s;
-}
-.reseaux a:hover { border-color: var(--second-color); }
-
 .formulaire { display: flex; flex-direction: column; align-items: flex-start; gap: 0.4rem; }
 .formulaire label {
   margin-top: 0.6rem;

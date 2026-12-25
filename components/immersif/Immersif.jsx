@@ -60,7 +60,7 @@ function construireBobine(projets) {
     [
       { type: "fin", titre: "Fin", sous: "Merci d'avoir regardé" },
       { type: "intertitre", kicker: "Pour la suite", titre: "Écrivez moi", sous: "Par email ou par formulaire" },
-      { type: "intertitre", kicker: "Retrouvez moi", titre: "GitHub, LinkedIn, Malt", sous: "MaelC-MLK" },
+      { type: "intertitre", kicker: "Retrouvez moi", titre: "GitHub", sous: "MaelC-MLK" },
       { type: "fin", titre: "Suite", sous: "au prochain épisode" },
     ],
   ];
@@ -422,8 +422,6 @@ export default function Immersif({ projets }) {
           </p>
           <p className={s.liens}>
             <a href={config.reseaux.github} target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href={config.reseaux.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href={config.reseaux.malt} target="_blank" rel="noopener noreferrer">Malt</a>
             <Link href="/">Version classique</Link>
           </p>
           <div className={s.ticket} role="group" aria-label="Votre ticket de séance">

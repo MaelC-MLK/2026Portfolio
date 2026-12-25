@@ -12,8 +12,6 @@ const config = {
   },
   reseaux: {
     github: "https://github.com/MaelC-MLK",
-    linkedin: "https://www.linkedin.com/in/mael-cheron-3a2302259/",
-    malt: "https://www.malt.fr/profile/maelcheron",
   },
 };
 
