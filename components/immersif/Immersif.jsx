@@ -27,7 +27,7 @@ const ANECDOTES = [
 ];
 
 const chapitres = [
-  { id: "ouverture", numero: "01", titre: "Maël Cheron", ligne: "Un film en six scènes" },
+  { id: "ouverture", numero: "01", titre: "Maël, le film", ligne: "Un film en six scènes" },
   { id: "synopsis", numero: "02", titre: "Synopsis", ligne: "Le personnage" },
   { id: "casting", numero: "03", titre: "Casting", ligne: "Les rôles qu'il sait tenir" },
   { id: "chronologie", numero: "04", titre: "Chronologie", ligne: "2022 à 2025" },
@@ -43,13 +43,13 @@ function construireBobine(projets) {
   const rempli = (liste) => [...liste, ...Array(4).fill({ type: "intertitre", kicker: "Prochainement", titre: "En tournage" })].slice(0, 4);
   const apres = [
     [
-      { type: "intertitre", kicker: "Une production", titre: "Maël Cheron présente", sous: "Un film en six scènes" },
+      { type: "intertitre", kicker: "Une production", titre: "Maël présente", sous: "Un film en six scènes" },
       { type: "intertitre", kicker: "Dans le rôle principal", titre: "Développeur web JR", sous: "Next.js, React, PHP, Python" },
       { type: "intertitre", kicker: "Et aussi", titre: "Technicien informatique", sous: "Support, parc, utilisateurs" },
       { type: "intertitre", kicker: "Tourné à", titre: config.localisation.replace(", France", ""), sous: "France" },
     ],
     [
-      { type: "replique", texte: "Le développeur devient un architecte.", auteur: "Maël Cheron" },
+      { type: "replique", texte: "Le développeur devient un architecte.", auteur: "Maël" },
       { type: "intertitre", kicker: "Côté code", titre: "De l'interface au serveur", sous: "Études, entreprise, projets personnels" },
       { type: "intertitre", kicker: "Côté support", titre: "Un problème réglé ne revient pas", sous: "Maintenance et parc informatique" },
       { type: "intertitre", kicker: "Hors écran", titre: "Films, séries, histoire, jeux vidéo", sous: "Curieux de tout" },
@@ -59,7 +59,7 @@ function construireBobine(projets) {
     rempli(projets.map((p) => ({ ...p, type: "affiche" }))),
     [
       { type: "fin", titre: "Fin", sous: "Merci d'avoir regardé" },
-      { type: "intertitre", kicker: "Pour la suite", titre: "Écrivez moi", sous: config.email },
+      { type: "intertitre", kicker: "Pour la suite", titre: "Écrivez moi", sous: "Par email ou par formulaire" },
       { type: "intertitre", kicker: "Retrouvez moi", titre: "GitHub, LinkedIn, Malt", sous: "MaelC-MLK" },
       { type: "fin", titre: "Suite", sous: "au prochain épisode" },
     ],
@@ -307,7 +307,7 @@ export default function Immersif({ projets }) {
       {panneau(
         0,
         <>
-          <h1 id="titre-ouverture" className={s.titre}>Maël Cheron</h1>
+          <h1 id="titre-ouverture" className={s.titre}>Maël, le film</h1>
           <p className={s.sous}>{config.disponibilite.poste}</p>
           <p className={s.texte}>
             Version immersive du portfolio : la pellicule tourne autour de vous, chaque scène est une image du film.

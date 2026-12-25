@@ -19,7 +19,7 @@ export default function Nav() {
   if (usePathname() === "/immersif") return null;
   return (
     <header className={s.nav}>
-      <Link href="/" className={s.navMarque} aria-label="Maël Cheron, accueil">MC</Link>
+      <Link href="/" className={s.navMarque} aria-label="Maël C., accueil">MC</Link>
       <nav aria-label="Navigation principale">
         <ul className={s.navListe}>
           {liens.map(([href, label], i) => (

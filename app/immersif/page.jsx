@@ -3,7 +3,7 @@ import projets from "@/data/projets.json";
 
 export const metadata = {
   title: "Version immersive",
-  description: "Le portfolio de Maël Cheron en version immersive : une pellicule en 3D qui se déroule autour du visiteur.",
+  description: "Le portfolio de Maël C. en version immersive : une pellicule en 3D qui se déroule autour du visiteur.",
   alternates: { canonical: "/immersif" },
 };
 

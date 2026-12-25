@@ -24,13 +24,13 @@ const mono = localFont({
   display: "swap",
 });
 
-const titreSite = "Maël Cheron, développeur web junior et technicien informatique";
+const titreSite = "Maël C., développeur web junior et technicien informatique";
 const description =
-  "Portfolio de Maël Cheron, Développeur web junior & technicien informatique en Dordogne. Support, parc informatique, Dev Web, VibeCode.";
+  "Portfolio de Maël C., Développeur web junior & technicien informatique en Dordogne. Support, parc informatique, Dev Web, VibeCode.";
 
 export const metadata = {
   metadataBase: new URL(config.domaine),
-  title: { default: titreSite, template: "%s | Maël Cheron" },
+  title: { default: titreSite, template: "%s | Maël C." },
   description,
   icons: { icon: "/favicon.svg" },
   alternates: { canonical: "/" },
@@ -38,7 +38,7 @@ export const metadata = {
     type: "website",
     locale: "fr_FR",
     url: "/",
-    siteName: "Maël Cheron",
+    siteName: "Maël C.",
     title: titreSite,
     description,
     images: [{ url: "/og.png", width: 1200, height: 630, alt: titreSite }],

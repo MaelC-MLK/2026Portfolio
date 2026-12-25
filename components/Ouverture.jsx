@@ -8,7 +8,7 @@ export default function Ouverture() {
       <div className={s.cadre} aria-hidden="true" />
       <div className={s.ouvertureContenu}>
         <p className="scene">SC. 01 / PRISE 1</p>
-        <h1 id="titre-ouverture" className={s.ouvertureTitre}>Maël Cheron</h1>
+        <h1 id="titre-ouverture" className={s.ouvertureTitre}>Maël, le film</h1>
         <span className={s.ouvertureTrait} aria-hidden="true" />
         <p className={s.ouvertureSousTitre}>Développeur web JR &amp; Technicien informatique </p>
         <p className={s.ouvertureActions}>

@@ -5,7 +5,7 @@ import s from "@/components/film.module.css";
 
 export const metadata = {
   title: "Bonus",
-  description: "Les bonus de Maël Cheron : petits jeux et expériences web.",
+  description: "Les bonus de Maël C. : petits jeux et expériences web.",
   alternates: { canonical: "/bonus" },
 };
 

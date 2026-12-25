@@ -4,7 +4,7 @@ import s from "@/components/film.module.css";
 
 export const metadata = {
   title: "Filmographie",
-  description: "Tous les projets de Maël Cheron : développement web, applications internes, refonte d'ERP.",
+  description: "Tous les projets de Maël C. : développement web, applications internes, refonte d'ERP.",
   alternates: { canonical: "/projets" },
 };
 

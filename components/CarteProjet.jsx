@@ -6,7 +6,7 @@ export default function CarteProjet({ projet: p }) {
     <article className={s.affiche}>
       {p.image && <img src={p.image} alt="" loading="lazy" className={s.afficheImage} />}
       {p.statut && <p className={`mono ${s.statut}`}>{p.statut}</p>}
-      <p className="scene">Maël Cheron présente</p>
+      <p className="scene">Maël présente</p>
       <h3 className={s.afficheTitre}>{p.titre}</h3>
       <p className={`mono ${s.afficheAnnee}`}>{p.annee}</p>
       <p className={s.afficheResume}>{p.resume}</p>

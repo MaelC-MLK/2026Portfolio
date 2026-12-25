@@ -1,8 +1,8 @@
-# Portfolio de Maël Cheron
+# Portfolio de Maël C.
 
-Portfolio personnel de Maël Cheron, développeur web junior et technicien informatique.
+Portfolio personnel de Maël C., développeur web junior et technicien informatique.
 
-Site en ligne : https://maelcheron.vercel.app
+Site en ligne : https://maelc.vercel.app
 
 Le site est construit comme un film : chaque section est une séquence, avec son code de plan façon claquette (« SC. 01 / PRISE 1 »).
 

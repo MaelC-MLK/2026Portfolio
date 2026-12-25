@@ -1,11 +1,11 @@
 // Seul endroit à modifier pour le domaine, les réseaux, le contact et la disponibilité.
 const config = {
-  domaine: "https://maelcheron.vercel.app", // nom de domaine final, sans slash final
-  nom: "Maël Cheron",
+  domaine: "https://maelc.vercel.app", // nom de domaine final, sans slash final
+  nom: "Maël C.",
   email: "maelcheron@gmail.com",
   localisation: "Périgueux / Limoges, France",
   formspree: "https://formspree.io/f/moeepnbw",
-  cv: "/CV_Cheron_Mael.pdf",
+  cv: "/CV_Mael_C.pdf",
   disponibilite: {
     actif: true,
     poste: "Développeur web JR & Technicien informatique",

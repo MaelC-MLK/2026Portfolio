@@ -47,7 +47,7 @@ export default function FormulaireContact({ endpoint, email }) {
       <p role="status" className={s.formulaireEtat}>
         {etat === "ok" && "Message reçu. Je vous réponds rapidement."}
         {etat === "erreur" && (
-          <>Le message n'est pas parti. Écrivez moi directement à <a href={`mailto:${email}`}>{email}</a>.</>
+          <>Le message n'est pas parti. Écrivez moi directement <a href={`mailto:${email}`}>par email</a>.</>
         )}
       </p>
     </form>

@@ -40,10 +40,10 @@ export function telechargerTicket({ duree, scenes, bobines, succes, rang, place,
   g.fillText("TICKET DE SÉANCE", 60, 80);
   g.fillStyle = "#EDEAE0";
   g.font = `900 104px ${titre}`;
-  g.fillText("MAËL CHERON", 60, 190);
+  g.fillText("MAËL, LE FILM", 60, 190);
   g.font = `500 26px ${mono}`;
   g.fillStyle = "rgba(237,234,224,0.7)";
-  g.fillText("le film, version immersive", 60, 236);
+  g.fillText("version immersive", 60, 236);
 
   const stats = [
     ["Durée", duree],
@@ -80,7 +80,7 @@ export function telechargerTicket({ duree, scenes, bobines, succes, rang, place,
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "ticket-mael-cheron.png";
+    a.download = "ticket-mael.png";
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   });

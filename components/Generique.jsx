@@ -26,7 +26,7 @@ export default function Generique() {
             )}
             <p className={s.ligneIcone}>
               <Mail size={20} strokeWidth={1.5} aria-hidden="true" />
-              <a href={`mailto:${config.email}`}>{config.email}</a>
+              <a href={`mailto:${config.email}`}>M'écrire par email</a>
             </p>
             <p className={s.ligneIcone}>
               <MapPin size={20} strokeWidth={1.5} aria-hidden="true" />
